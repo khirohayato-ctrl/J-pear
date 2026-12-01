@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ja" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
@@ -7,7 +7,7 @@
   <meta name="description" content="鹿児島県霧島市を拠点とするJ-pear（ジェイ-ペア）は、鹿児島の経営コンサルタント・技術顧問・中小企業顧問として、経営改善計画・補助金活用の事業計画策定から、よろず支援等での相談後の現場伴走、事業継続・後継者育成、トヨタ生産方式（TPS・5S）による業務改善まで一貫支援します。" />
   <meta name="keywords" content="鹿児島 経営コンサルタント,霧島市,技術顧問,中小企業顧問,よろず支援 伴走,補助金 事業計画,経営改善計画,事業継続,後継者育成,トヨタ生産方式,TPS,5S,工場改善" />
 
-  <!-- Tailwind CSS CDN (非同期・標準ユーティリティクラスのみ使用) -->
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Google Fonts: Noto Serif JP & Noto Sans JP -->
@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet" />
 
-  <!-- 完全自己完結型CSS（CDN未読込時でもブランドカラー・レイアウトを100%保証） -->
+  <!-- 完全自己完結型CSS -->
   <style>
     :root {
       --navy-50: #F3F6FA;
@@ -114,13 +114,13 @@
 <body class="antialiased">
 
   <!-- =====================================================================
-       HEADER NAVIGATION
+       HEADER NAVIGATION (1行に収まり段落ちしない設計)
   ===================================================================== -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
       <!-- Brand Logo -->
-      <a href="#top" class="flex items-center gap-3 focus:outline-none">
-        <svg viewBox="0 0 220 75" class="h-10 sm:h-12 w-auto" role="img" aria-label="J-pear（ジェイ-ペア）">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0 focus:outline-none">
+        <svg viewBox="0 0 220 75" class="h-10 sm:h-11 w-auto" role="img" aria-label="J-pear（ジェイ-ペア）">
           <defs>
             <linearGradient id="headerGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stop-color="#B88E3E" />
@@ -132,20 +132,20 @@
           <path d="M 184 2 L 186 10 L 194 12 L 186 14 L 184 22 L 182 14 L 174 12 L 182 10 Z" fill="url(#headerGoldGrad)" />
           <text x="26" y="50" fill="#0B213D" font-family="'Noto Serif JP', Georgia, serif" font-weight="700" font-style="italic" font-size="40" letter-spacing="-0.5">J-pear</text>
         </svg>
-        <span class="hidden md:inline-block text-xs text-slate-500 border-l border-slate-200 pl-3 leading-tight">
+        <span class="hidden xl:inline-block text-[11px] text-slate-500 border-l border-slate-200 pl-2.5 leading-tight whitespace-nowrap">
           鹿児島の経営コンサルタント・<br />技術顧問・中小企業顧問
         </span>
       </a>
 
-      <!-- Desktop Navigation -->
-      <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-brand-navy">
-        <a href="#concept" class="hover:text-amber-700 transition">コンセプト</a>
-        <a href="#challenges" class="hover:text-amber-700 transition">お客様の困りごと</a>
-        <a href="#domains" class="hover:text-amber-700 transition">3つの支援領域</a>
-        <a href="#plans" class="hover:text-amber-700 transition">支援プラン</a>
-        <a href="#profile" class="hover:text-amber-700 transition">代表プロフィール</a>
-        <a href="#faq" class="hover:text-amber-700 transition">よくある質問</a>
-        <a href="#contact" class="px-4 py-2.5 rounded-xl btn-navy shadow-sm">
+      <!-- Desktop Navigation (6項目 + お問い合わせボタンを1行配置) -->
+      <nav aria-label="メインナビゲーション" class="hidden lg:flex items-center gap-4 xl:gap-6 text-[13px] xl:text-sm font-semibold text-brand-navy whitespace-nowrap shrink-0">
+        <a href="#concept" class="hover:text-amber-700 transition whitespace-nowrap">コンセプト</a>
+        <a href="#challenges" class="hover:text-amber-700 transition whitespace-nowrap">困りごと</a>
+        <a href="#domains" class="hover:text-amber-700 transition whitespace-nowrap">支援領域</a>
+        <a href="#plans" class="hover:text-amber-700 transition whitespace-nowrap">支援プラン</a>
+        <a href="#profile" class="hover:text-amber-700 transition whitespace-nowrap">プロフィール</a>
+        <a href="#faq" class="hover:text-amber-700 transition whitespace-nowrap">よくある質問</a>
+        <a href="#contact" class="px-3.5 py-2 rounded-xl btn-navy shadow-sm whitespace-nowrap">
           お問い合わせ
         </a>
       </nav>
@@ -155,7 +155,7 @@
         type="button"
         id="mobile-menu-btn"
         aria-label="メニューを開く"
-        class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-brand-navy hover:bg-slate-50 transition"
+        class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-brand-navy hover:bg-slate-50 transition shrink-0"
         onclick="toggleMobileMenu()"
       >
         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -227,14 +227,12 @@
           <!-- Right 3-Pillar & Core Philosophy Visual Card -->
           <div class="lg:col-span-5">
             <div class="rounded-2xl bg-white text-brand-navy p-6 sm:p-8 shadow-2xl border border-brand-gold-light space-y-5">
-              <!-- Top Brand Logo Emblem & Core Philosophy Visual Banner -->
               <div class="rounded-xl bg-white p-5 border border-brand-gold-light shadow-inner relative overflow-hidden">
                 <div class="flex items-center justify-between gap-2 mb-2">
                   <span class="inline-block text-[10px] sm:text-xs font-bold tracking-widest text-brand-gold-dark uppercase">CORE PHILOSOPHY</span>
                   <span class="px-2.5 py-0.5 rounded-md bg-brand-navy text-brand-gold-light text-[11px] font-bold">トヨタグループ実績</span>
                 </div>
 
-                <!-- J-pear Brand Logo SVG -->
                 <div class="my-2 flex justify-center">
                   <svg viewBox="0 0 420 145" class="w-full max-w-[270px] h-auto" role="img" aria-label="J-pear ロゴ">
                     <defs>
@@ -619,7 +617,7 @@
                 <li class="flex items-start gap-2"><span class="text-brand-gold-dark font-bold">✓</span><span>よろず支援等での相談内容の現場落とし込み・定着</span></li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('経営・利益改善（経営顧問・経営改善計画・補助金事業計画）について')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-slate-100 text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('経営・事業戦略アドバイザリー')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-slate-100 text-xs sm:text-sm font-bold transition">
               経営・利益改善の相談をする
             </a>
           </div>
@@ -640,7 +638,7 @@
                 <li class="flex items-start gap-2"><span class="text-brand-gold-dark font-bold">✓</span><span>経営方針を現場の行動へつなぐマネジメント設計</span></li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('組織・人材育成（事業継続・後継者育成・多能工化）について')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-slate-100 text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('DX推進・現場基盤づくり')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-slate-100 text-xs sm:text-sm font-bold transition">
               組織・後継者育成の相談をする
             </a>
           </div>
@@ -661,7 +659,7 @@
                 <li class="flex items-start gap-2"><span class="text-brand-gold-dark font-bold">✓</span><span>技術顧問・開発アドバイザーとしての設計・開発助言</span></li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('業務改善・技術顧問（TPS・5S・DX・新製品開発）について')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-slate-100 text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('生産管理・業務改善（TPS/BPR）')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-slate-100 text-xs sm:text-sm font-bold transition">
               業務改善・技術顧問の相談をする
             </a>
           </div>
@@ -703,7 +701,7 @@
                 <li class="flex items-start gap-2"><span class="text-brand-gold-dark font-bold">●</span><span>月1〜2回のオンライン／対面壁打ち</span></li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('支援プランA（課題整理・経営壁打ちプラン）について')" class="block w-full py-3 rounded-xl bg-brand-tint hover:bg-slate-200 text-brand-navy text-center text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('経営・事業戦略アドバイザリー', '【ご希望プラン】支援プランA（課題整理・経営壁打ちプラン）')" class="block w-full py-3 rounded-xl bg-brand-tint hover:bg-slate-200 text-brand-navy text-center text-xs sm:text-sm font-bold transition">
               Plan A について問い合わせる
             </a>
           </div>
@@ -726,7 +724,7 @@
                 <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">●</span><span>チャット・メールでの随時経営・技術相談対応</span></li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('支援プランB（経営パートナー伴走プラン）について')" class="block w-full py-3.5 rounded-xl btn-gold text-center text-xs sm:text-sm shadow">
+            <a href="#contact" onclick="presetConsultationType('生産管理・業務改善（TPS/BPR）', '【ご希望プラン】支援プランB（経営パートナー伴走プラン）')" class="block w-full py-3.5 rounded-xl btn-gold text-center text-xs sm:text-sm shadow">
               Plan B について問い合わせる
             </a>
           </div>
@@ -748,7 +746,7 @@
                 <li class="flex items-start gap-2"><span class="text-brand-gold-dark font-bold">●</span><span>多能工化・後継者育成・技能継承の仕組み構築</span></li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('支援プランC（全社改革・技術開発推進プラン）について')" class="block w-full py-3 rounded-xl bg-brand-tint hover:bg-slate-200 text-brand-navy text-center text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('DX推進・現場基盤づくり', '【ご希望プラン】支援プランC（全社改革・技術開発推進プラン）')" class="block w-full py-3 rounded-xl bg-brand-tint hover:bg-slate-200 text-brand-navy text-center text-xs sm:text-sm font-bold transition">
               Plan C について問い合わせる
             </a>
           </div>
@@ -884,7 +882,6 @@
         </div>
 
         <div class="space-y-4">
-          <!-- FAQ 1 -->
           <details class="group rounded-2xl border border-slate-200 bg-brand-tint p-5 sm:p-6 open:bg-white open:shadow-sm transition" open>
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-base sm:text-lg font-bold text-brand-navy">
               <span>Q1. 鹿児島県内のどの地域まで訪問してもらえますか？</span>
@@ -895,7 +892,6 @@
             </p>
           </details>
 
-          <!-- FAQ 2 -->
           <details class="group rounded-2xl border border-slate-200 bg-brand-tint p-5 sm:p-6 open:bg-white open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-base sm:text-lg font-bold text-brand-navy">
               <span>Q2. 従業員数名〜数十名規模でも「中小企業顧問」「技術顧問」として契約できますか？</span>
@@ -906,7 +902,6 @@
             </p>
           </details>
 
-          <!-- FAQ 3 -->
           <details class="group rounded-2xl border border-slate-200 bg-brand-tint p-5 sm:p-6 open:bg-white open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-base sm:text-lg font-bold text-brand-navy">
               <span>Q3. よろず支援拠点や商工会で相談した後の「実行伴走」にも対応していますか？</span>
@@ -917,7 +912,6 @@
             </p>
           </details>
 
-          <!-- FAQ 4 -->
           <details class="group rounded-2xl border border-slate-200 bg-brand-tint p-5 sm:p-6 open:bg-white open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-base sm:text-lg font-bold text-brand-navy">
               <span>Q4. 補助金申請に向けた事業計画の壁打ちや、事業継続・後継者育成の相談も可能ですか？</span>
@@ -928,7 +922,6 @@
             </p>
           </details>
 
-          <!-- FAQ 5 -->
           <details class="group rounded-2xl border border-slate-200 bg-brand-tint p-5 sm:p-6 open:bg-white open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-base sm:text-lg font-bold text-brand-navy">
               <span>Q5. 技術顧問として、スポットでの設計レビューや新製品開発の相談だけお願いできますか？</span>
@@ -943,7 +936,7 @@
     </section>
 
     <!-- =====================================================================
-         SECTION 7: お問い合わせ (#contact)
+         SECTION 7: お問い合わせ (#contact) - GAS経由でスプレッドシート＆メール送信
     ===================================================================== -->
     <section id="contact" class="py-16 sm:py-24 bg-brand-tint">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -954,12 +947,12 @@
           </h2>
           <div class="gold-divider mx-auto"></div>
           <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            まずは、貴社の課題をお聞かせください。鹿児島県内でのご訪問面談・オンライン相談のいずれも承っております。下記フォームより必要事項をご入力のうえ送信いただくと、担当者宛てのメール作成画面が起動します。
+            まずは、貴社の課題をお聞かせください。鹿児島県内でのご訪問面談・オンライン相談のいずれも承っております。下記フォームより必要事項をご入力のうえ「送信する」を押してください。
           </p>
         </div>
 
         <div class="rounded-2xl bg-white p-6 sm:p-10 border border-slate-200 shadow-lg">
-          <form id="inquiry-form" onsubmit="handleInquirySubmit(event)" class="space-y-6" novalidate>
+          <form id="jpearContactForm" class="space-y-6" novalidate>
             <!-- Honeypot Field for Bot Prevention -->
             <div class="hidden" aria-hidden="true">
               <label for="website-hp">Leave this field blank</label>
@@ -969,28 +962,30 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <!-- Company Name -->
               <div>
-                <label for="company-name" class="block text-sm font-bold text-brand-navy mb-1.5">
+                <label for="companyName" class="block text-sm font-bold text-brand-navy mb-1.5">
                   貴社名 <span class="text-red-600">*</span>
                 </label>
                 <input
                   type="text"
-                  id="company-name"
+                  id="companyName"
+                  name="companyName"
                   required
-                  placeholder="例：株式会社サンプル製作所"
+                  placeholder="例：〇〇株式会社"
                   class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
 
               <!-- Contact Person Name -->
               <div>
-                <label for="person-name" class="block text-sm font-bold text-brand-navy mb-1.5">
+                <label for="personName" class="block text-sm font-bold text-brand-navy mb-1.5">
                   お名前・お役職 <span class="text-red-600">*</span>
                 </label>
                 <input
                   type="text"
-                  id="person-name"
+                  id="personName"
+                  name="personName"
                   required
-                  placeholder="例：代表取締役 山田 太郎"
+                  placeholder="例：山田 太郎（代表取締役）"
                   class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
@@ -999,28 +994,30 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <!-- Phone Number -->
               <div>
-                <label for="phone-number" class="block text-sm font-bold text-brand-navy mb-1.5">
+                <label for="phoneNumber" class="block text-sm font-bold text-brand-navy mb-1.5">
                   お電話番号 <span class="text-red-600">*</span>
                 </label>
                 <input
                   type="tel"
-                  id="phone-number"
+                  id="phoneNumber"
+                  name="phoneNumber"
                   required
-                  placeholder="例：0995-00-0000 / 090-1234-5678"
+                  placeholder="例：0995-00-0000"
                   class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
 
               <!-- Email Address -->
               <div>
-                <label for="sender-email" class="block text-sm font-bold text-brand-navy mb-1.5">
-                  ご連絡先メールアドレス <span class="text-red-600">*</span>
+                <label for="senderEmail" class="block text-sm font-bold text-brand-navy mb-1.5">
+                  メールアドレス <span class="text-red-600">*</span>
                 </label>
                 <input
                   type="email"
-                  id="sender-email"
+                  id="senderEmail"
+                  name="senderEmail"
                   required
-                  placeholder="例：info@example.co.jp"
+                  placeholder="例：info@example.com"
                   class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
@@ -1028,51 +1025,52 @@
 
             <!-- Address Field -->
             <div>
-              <label for="company-address" class="block text-sm font-bold text-brand-navy mb-1.5">
+              <label for="companyAddress" class="block text-sm font-bold text-brand-navy mb-1.5">
                 ご住所・所在地 <span class="text-xs font-normal text-slate-500">（任意）</span>
               </label>
               <input
                 type="text"
-                id="company-address"
-                placeholder="例：〒899-4300 鹿児島県霧島市国分中央1-1-1"
+                id="companyAddress"
+                name="companyAddress"
+                placeholder="例：鹿児島県霧島市..."
                 class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
               />
             </div>
 
             <!-- Consultation Category -->
             <div>
-              <label for="consultation-type" class="block text-sm font-bold text-brand-navy mb-1.5">
-                ご相談領域・ご希望プラン
+              <label for="consultationType" class="block text-sm font-bold text-brand-navy mb-1.5">
+                ご相談領域・プラン
               </label>
               <select
-                id="consultation-type"
+                id="consultationType"
+                name="consultationType"
                 class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-amber-400"
               >
-                <option value="経営・利益改善（経営顧問・経営改善計画・補助金事業計画）について">経営・利益改善（経営顧問・経営改善計画・補助金事業計画）について</option>
-                <option value="組織・人材育成（事業継続・後継者育成・多能工化）について">組織・人材育成（事業継続・後継者育成・多能工化）について</option>
-                <option value="業務改善・技術顧問（TPS・5S・DX・新製品開発）について">業務改善・技術顧問（TPS・5S・DX・新製品開発）について</option>
-                <option value="支援プランA（課題整理・経営壁打ちプラン）について">支援プランA（課題整理・経営壁打ちプラン）について</option>
-                <option value="支援プランB（経営パートナー伴走プラン）について">支援プランB（経営パートナー伴走プラン）について</option>
-                <option value="支援プランC（全社改革・技術開発推進プラン）について">支援プランC（全社改革・技術開発推進プラン）について</option>
-                <option value="まずは全般的な初回相談を希望">まずは全般的な初回相談を希望</option>
+                <option value="">選択してください</option>
+                <option value="経営・事業戦略アドバイザリー">経営・事業戦略アドバイザリー</option>
+                <option value="生産管理・業務改善（TPS/BPR）">生産管理・業務改善（TPS/BPR）</option>
+                <option value="DX推進・現場基盤づくり">DX推進・現場基盤づくり</option>
+                <option value="その他">その他</option>
               </select>
             </div>
 
             <!-- Consultation Details -->
             <div>
-              <label for="inquiry-message" class="block text-sm font-bold text-brand-navy mb-1.5">
-                現在の課題・ご相談内容 <span class="text-red-600">*</span>
+              <label for="inquiryMessage" class="block text-sm font-bold text-brand-navy mb-1.5">
+                ご相談内容 <span class="text-red-600">*</span>
               </label>
               <textarea
-                id="inquiry-message"
+                id="inquiryMessage"
+                name="inquiryMessage"
                 rows="5"
                 required
-                placeholder="現在お悩みの課題や、ご相談されたい背景・ご希望時期などをご自由にご記入ください。"
+                placeholder="ご相談内容をご記入ください"
                 class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
               ></textarea>
             </div>
 
-            <!-- Built-in Human Verification Checkbox (No external iframe blocking) -->
+            <!-- Human Verification Checkbox -->
             <div class="pt-1 space-y-2">
               <label class="block text-sm font-bold text-brand-navy">
                 スパム・不正送信防止認証 <span class="text-red-600">*</span>
@@ -1101,65 +1099,28 @@
             <!-- Validation Error Message Box -->
             <div id="contact-error-alert" class="hidden rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-xs sm:text-sm text-red-700 font-medium"></div>
 
-            <!-- Submit Button -->
-            <div class="pt-2">
+            <!-- Submit Button & Status Message -->
+            <div class="pt-2 space-y-3">
               <button
                 type="submit"
+                id="submitBtn"
                 class="w-full py-4 px-6 rounded-xl btn-navy text-sm sm:text-base shadow-lg flex items-center justify-center gap-2"
               >
-                <span>入力内容でお問い合わせメールを作成する</span>
+                <span>送信する</span>
                 <svg class="w-4 h-4 text-brand-gold-light" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
               </button>
+              <p id="formStatus" class="text-sm font-bold text-center min-h-[1.25rem]"></p>
             </div>
           </form>
-
-          <!-- Post-Submit Confirmation & Copy Panel -->
-          <div id="contact-success-panel" class="hidden mt-8 rounded-2xl bg-brand-tint border border-brand-gold p-6 space-y-4">
-            <div class="flex items-start gap-3">
-              <div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 font-bold">
-                ✓
-              </div>
-              <div class="space-y-1">
-                <h3 class="font-heading text-base sm:text-lg font-bold text-brand-navy">
-                  お問い合わせメールの作成画面を起動しました
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  メールソフトが立ち上がりましたら、そのまま送信ボタンを押してください。もしメールソフトが起動しない場合は、下のボタンから内容をコピーして送信いただけます。
-                </p>
-              </div>
-            </div>
-
-            <pre id="inquiry-summary-preview" class="p-4 rounded-xl bg-white border border-slate-200 text-xs text-slate-700 whitespace-pre-wrap leading-relaxed"></pre>
-
-            <div class="flex flex-col sm:flex-row gap-3">
-              <button
-                type="button"
-                onclick="copyInquiryContent()"
-                class="flex-1 py-2.5 px-4 rounded-xl btn-navy text-xs sm:text-sm"
-              >
-                お問い合わせ内容をコピーする
-              </button>
-              <button
-                type="button"
-                onclick="reopenMailClient()"
-                class="flex-1 py-2.5 px-4 rounded-xl bg-white border border-brand-navy text-brand-navy text-xs sm:text-sm font-bold hover:bg-slate-50 transition"
-              >
-                メール作成画面をもう一度開く
-              </button>
-            </div>
-            <p id="copy-feedback" class="hidden text-xs font-bold text-emerald-700 text-center">
-              ✓ クリップボードにコピーしました
-            </p>
-          </div>
         </div>
       </div>
     </section>
   </main>
 
   <!-- =====================================================================
-       FOOTER
+       FOOTER (6項目 + お問い合わせ)
   ===================================================================== -->
   <footer class="bg-brand-navy-dark text-slate-300 py-12 border-t border-brand-gold/30">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1184,12 +1145,12 @@
           </p>
         </div>
 
-        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm font-medium text-slate-300">
+        <nav aria-label="フッターナビゲーション" class="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-medium text-slate-300">
           <a href="#concept" class="hover:text-brand-gold-light transition">コンセプト</a>
-          <a href="#challenges" class="hover:text-brand-gold-light transition">お客様の困りごと</a>
-          <a href="#domains" class="hover:text-brand-gold-light transition">3つの支援領域</a>
+          <a href="#challenges" class="hover:text-brand-gold-light transition">困りごと</a>
+          <a href="#domains" class="hover:text-brand-gold-light transition">支援領域</a>
           <a href="#plans" class="hover:text-brand-gold-light transition">支援プラン</a>
-          <a href="#profile" class="hover:text-brand-gold-light transition">代表プロフィール</a>
+          <a href="#profile" class="hover:text-brand-gold-light transition">プロフィール</a>
           <a href="#faq" class="hover:text-brand-gold-light transition">よくある質問</a>
           <a href="#contact" class="hover:text-brand-gold-light transition">お問い合わせ</a>
         </nav>
@@ -1203,15 +1164,13 @@
   </footer>
 
   <!-- =====================================================================
-       JAVASCRIPT LOGIC (Self-contained & Error-handled)
+       JAVASCRIPT LOGIC (GAS経由送信・UI制御)
   ===================================================================== -->
   <script>
-    const RECIPIENT_PARTS = ['hiro_899_007', 'yahoo.co.jp'];
+    const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwTvhpYDbP7W_FGgsh7VxjfdCVhQpMF0nz7csRcLDoxDFT6I7zQ92aOTDilZi_oBVxYIw/exec';
 
     const appState = {
-      isHumanVerified: false,
-      formattedSummaryText: '',
-      latestMailtoUrl: ''
+      isHumanVerified: false
     };
 
     function handleRobotCheck(checkbox) {
@@ -1263,16 +1222,16 @@
     }
 
     function selectChallengeForInquiry(challengeText) {
-      const messageField = document.getElementById('inquiry-message');
-      const selectField = document.getElementById('consultation-type');
+      const messageField = document.getElementById('inquiryMessage');
+      const selectField = document.getElementById('consultationType');
 
       if (selectField) {
         if (challengeText.indexOf('経営・利益') !== -1) {
-          selectField.value = '経営・利益改善（経営顧問・経営改善計画・補助金事業計画）について';
+          selectField.value = '経営・事業戦略アドバイザリー';
         } else if (challengeText.indexOf('組織・人材') !== -1) {
-          selectField.value = '組織・人材育成（事業継続・後継者育成・多能工化）について';
+          selectField.value = 'DX推進・現場基盤づくり';
         } else if (challengeText.indexOf('業務・技術') !== -1) {
-          selectField.value = '業務改善・技術顧問（TPS・5S・DX・新製品開発）について';
+          selectField.value = '生産管理・業務改善（TPS/BPR）';
         }
       }
 
@@ -1289,10 +1248,16 @@
       }
     }
 
-    function presetConsultationType(optionLabel) {
-      const selectField = document.getElementById('consultation-type');
-      if (selectField) {
+    function presetConsultationType(optionLabel, notePrefix) {
+      const selectField = document.getElementById('consultationType');
+      const messageField = document.getElementById('inquiryMessage');
+
+      if (selectField && optionLabel) {
         selectField.value = optionLabel;
+      }
+
+      if (messageField && notePrefix && messageField.value.indexOf(notePrefix) === -1) {
+        messageField.value = notePrefix + '\n\n' + messageField.value;
       }
     }
 
@@ -1305,109 +1270,84 @@
       }
     }
 
-    function handleInquirySubmit(event) {
-      event.preventDefault();
+    const form = document.getElementById('jpearContactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const statusEl = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const honeypot = document.getElementById('website-hp');
+      if (honeypot && honeypot.value.trim() !== '') {
+        return;
+      }
+
+      const formData = new FormData(form);
+      const payload = {
+        companyName: (formData.get('companyName') || '').trim(),
+        personName: (formData.get('personName') || '').trim(),
+        phoneNumber: (formData.get('phoneNumber') || '').trim(),
+        senderEmail: (formData.get('senderEmail') || '').trim(),
+        companyAddress: (formData.get('companyAddress') || '').trim(),
+        consultationType: (formData.get('consultationType') || '').trim(),
+        inquiryMessage: (formData.get('inquiryMessage') || '').trim()
+      };
+
+      if (!payload.companyName || !payload.personName || !payload.phoneNumber || !payload.senderEmail || !payload.inquiryMessage) {
+        displayFormError('必須項目（貴社名・お名前・お電話番号・メールアドレス・ご相談内容）をすべてご入力ください。');
+        return;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(payload.senderEmail)) {
+        displayFormError('有効なメールアドレス形式でご入力ください。');
+        return;
+      }
+
+      if (!appState.isHumanVerified) {
+        displayFormError('不正送信防止のため、「私はロボットではありません」にチェックを入れてください。');
+        return;
+      }
+
+      const errorAlert = document.getElementById('contact-error-alert');
+      if (errorAlert) {
+        errorAlert.classList.add('hidden');
+        errorAlert.textContent = '';
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = '送信中...';
+      if (statusEl) {
+        statusEl.style.color = '#333';
+        statusEl.textContent = '送信しています。しばらくお待ちください...';
+      }
 
       try {
-        const honeypot = document.getElementById('website-hp');
-        if (honeypot && honeypot.value.trim() !== '') {
-          return;
+        await fetch(GAS_WEB_APP_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {
+            'Content-Type': 'text/plain;charset=utf-8'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        if (statusEl) {
+          statusEl.style.color = 'green';
+          statusEl.textContent = 'お問い合わせを送信しました。ありがとうございます。';
         }
-
-        const companyName = document.getElementById('company-name').value.trim();
-        const personName = document.getElementById('person-name').value.trim();
-        const phoneNumber = document.getElementById('phone-number').value.trim();
-        const senderEmail = document.getElementById('sender-email').value.trim();
-        const companyAddress = document.getElementById('company-address').value.trim();
-        const consultationType = document.getElementById('consultation-type').value;
-        const inquiryMessage = document.getElementById('inquiry-message').value.trim();
-
-        if (!companyName || !personName || !phoneNumber || !senderEmail || !inquiryMessage) {
-          displayFormError('必須項目（貴社名・お名前・お電話番号・メールアドレス・ご相談内容）をすべてご入力ください。');
-          return;
+        form.reset();
+        appState.isHumanVerified = false;
+      } catch (error) {
+        if (statusEl) {
+          statusEl.style.color = 'red';
+          statusEl.textContent = '送信中にエラーが発生しました。時間をおいて再度お試しください。';
         }
-
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!emailRegex.test(senderEmail)) {
-          displayFormError('有効なメールアドレス形式でご入力ください。');
-          return;
-        }
-
-        if (!appState.isHumanVerified) {
-          displayFormError('不正送信防止のため、「私はロボットではありません」にチェックを入れてください。');
-          return;
-        }
-
-        const errorAlert = document.getElementById('contact-error-alert');
-        if (errorAlert) {
-          errorAlert.classList.add('hidden');
-          errorAlert.textContent = '';
-        }
-
-        const summaryLines = [
-          'J-pear ホームページより以下の通りお問い合わせがありました。',
-          '--------------------------------------------------',
-          '■ 貴社名：' + companyName,
-          '■ お名前・お役職：' + personName,
-          '■ お電話番号：' + phoneNumber,
-          '■ メールアドレス：' + senderEmail,
-          '■ ご住所・所在地：' + (companyAddress || '未記入'),
-          '■ ご相談領域・プラン：' + consultationType,
-          '--------------------------------------------------',
-          '■ ご相談内容：',
-          inquiryMessage,
-          '--------------------------------------------------'
-        ];
-
-        const formattedText = summaryLines.join('\n');
-        appState.formattedSummaryText = formattedText;
-
-        const targetEmail = RECIPIENT_PARTS[0] + '@' + RECIPIENT_PARTS[1];
-        const subject = encodeURIComponent('【J-pear お問い合わせ】' + companyName + ' ' + personName + '様より');
-        const body = encodeURIComponent(formattedText);
-        const mailtoUrl = 'mailto:' + targetEmail + '?subject=' + subject + '&body=' + body;
-        appState.latestMailtoUrl = mailtoUrl;
-
-        const previewBox = document.getElementById('inquiry-summary-preview');
-        const successPanel = document.getElementById('contact-success-panel');
-        if (previewBox) previewBox.textContent = formattedText;
-        if (successPanel) successPanel.classList.remove('hidden');
-
-        window.location.href = mailtoUrl;
-      } catch (err) {
-        displayFormError('送信処理中に問題が発生しました。入力内容をご確認のうえ再度お試しください。');
-      }
-    }
-
-    function reopenMailClient() {
-      if (appState.latestMailtoUrl) {
-        window.location.href = appState.latestMailtoUrl;
-      }
-    }
-
-    function copyInquiryContent() {
-      if (!appState.formattedSummaryText) return;
-      const tempTextarea = document.createElement('textarea');
-      tempTextarea.value = appState.formattedSummaryText;
-      tempTextarea.style.position = 'fixed';
-      tempTextarea.style.opacity = '0';
-      document.body.appendChild(tempTextarea);
-      tempTextarea.select();
-      try {
-        document.execCommand('copy');
-        const feedback = document.getElementById('copy-feedback');
-        if (feedback) {
-          feedback.classList.remove('hidden');
-          setTimeout(function () {
-            feedback.classList.add('hidden');
-          }, 3000);
-        }
-      } catch (e) {
-        // Ignore clipboard restrictions
       } finally {
-        document.body.removeChild(tempTextarea);
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>送信する</span><svg class="w-4 h-4 text-brand-gold-light" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>';
       }
-    }
+    });
   </script>
 </body>
-</html>
+</html>. 
